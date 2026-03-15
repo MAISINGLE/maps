@@ -1,0 +1,9 @@
+{
+  "name": "live-location-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Public-ready location tracking web app with Leaflet and a built-in Node server.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
